@@ -20,15 +20,19 @@ footer {
   color: var(--brand-color-accent);
 }
 
+h2 {
+  font-size: large;
+}
+
 @media screen and (max-width: 700px) {
-  /* TODO: Drop this bandaid and fix nav */
   h2 {
-    font-size: large;
+    font-size: medium;
   }
 
   footer {
     align-items: center;
     flex-direction: column;
+    gap: 8px;
   }
 }
 
@@ -47,6 +51,13 @@ footer {
   vertical-align: middle;
   object-fit: cover;
   border: 2px solid var(--brand-color-accent);
+}
+
+.subtitle-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
 #nav-menu ol {
