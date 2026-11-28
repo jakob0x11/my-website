@@ -30,7 +30,7 @@
     </div>
     <nav id="nav-menu">
       <ol>
-        <li><a href="#" aria-current="page">Home</a></li>
+        <li><a href="#" aria-current="page" class="nav-current">Home</a></li>
         <li><a href="pages/engineer.html">Engineer</a></li>
       </ol>
     </nav>
@@ -40,7 +40,7 @@
       <div class="text-section">
         <p>
           Hello &#128075; my name is Jakob, and I 
-          work as a senior software engineer at <a href="https://www.cvent.com">Cvent</a>.
+          work as a senior software engineer at <x-blank-link text="Cvent" href="https://www.cvent.com"></x-blank-link>.
         </p>
       </div>
 
@@ -62,12 +62,12 @@
           You see, I regularly program in %s when I put on my frontend developer 
           hat at work."
           right="The corporate world's most loved library."
-          footnote="<a href='https://react.dev/'>React</a>"
+          footnote="<x-blank-link text='React' href='https://react.dev/'></x-blank-link>"
         ></x-info-section>
           
         <p>
           So, I thought, why not try using 
-          <a href="https://plainvanillaweb.com/index.html">plain vanilla</a>
+          <x-blank-link text="plain vanilla" href="https://plainvanillaweb.com/index.html"></x-blank-link>
           techniques for building my own website? And that is exactly what
           I did.
         </p>
@@ -101,4 +101,8 @@
     </div>
   </main>
 </body>
+<footer>
+  <p>email: jakob0x11 at pm dot me</p>
+  <p><x-blank-link text="linkedin" href="https://www.linkedin.com/in/jakob-horvath-33202719a/"></x-blank-link>&nbsp;<small>(sigh)</small></p>
+</footer>
 </html>

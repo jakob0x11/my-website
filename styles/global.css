@@ -8,15 +8,28 @@ body {
   color: var(--brand-color-accent);
 }
 
-/* TODO: Drop this bandaid and fix nav */
-@media screen and (max-width: 400px) {
+header {
+  margin-bottom: 48px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 72px;
+  background-color: var(--brand-color-main);
+  color: var(--brand-color-accent);
+}
+
+@media screen and (max-width: 700px) {
+  /* TODO: Drop this bandaid and fix nav */
   h2 {
     font-size: large;
   }
-}
 
-header {
-  margin-bottom: 48px;
+  footer {
+    align-items: center;
+    flex-direction: column;
+  }
 }
 
 .title-section {
@@ -52,6 +65,10 @@ header {
 }
 
 #nav-menu ol a:hover {
+  text-decoration: none;
+}
+
+.nav-current {
   text-decoration: none;
 }
 
